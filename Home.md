@@ -1,10 +1,10 @@
 ![BTEAM](http://bazsey.com/logo2.jpg)
 ## Mész azt beadja 
-### Garandtál 20 FPS
+### "Garand"tált 20 FPS 🐷 
 Pinkiconfig mentes
 https://github.com/Bazsey/Cod2refun/blob/master/ultimate.cfg
 [1.3 Patcg](https://mega.nz/#!o45H0AoD!ZYviFTrogp86ZIAyqVV54iNFDgNJH7QbYj5Zh5wc_8c)
 [PB mappa mert megérdemled](https://mega.nz/#!E4hEGQKZ!fZORd0w9zfa_88mnovlRWW_R08YJlKBW7bKpmKo4VZs)
 
-## Akiknek köszönhetjük:
+## Akiknek köszönhetjük: ❤️ 
 ![NOno](http://bazsey.com/20091029(004).jpg)
