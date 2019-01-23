@@ -9,4 +9,8 @@ Pinkiconfig mentes
 * [PB mappa mert megérdemled](https://mega.nz/#!E4hEGQKZ!fZORd0w9zfa_88mnovlRWW_R08YJlKBW7bKpmKo4VZs)
 
 ## Akiknek köszönhetjük: ❤️ 
-![NOno](http://bazsey.com/20091029(004).jpg)
+![Tiplee](http://bazsey.com/tip2.jpg)
+![NOno](http://bazsey.com/20091029(004).jpg)![Shyguy](http://bazsey.com/DSC02149.JPG)
+
+BONUS CHEAT CODE:
+https://tinyurl.com/y9ronvtz
