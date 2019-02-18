@@ -8,6 +8,9 @@ Pinkiconfig mentes
 
 * [PB mappa mert megérdemled](https://mega.nz/#!E4hEGQKZ!fZORd0w9zfa_88mnovlRWW_R08YJlKBW7bKpmKo4VZs)
 
+* `http://bazsey.com/make_cod2server_v1.1.zip`
+
+
 ## Akiknek köszönhetjük: ❤️ 
 ![Tiplee](http://bazsey.com/tip2.jpg)
 ![NOno](http://bazsey.com/20091029(004).jpg)![Shyguy](http://bazsey.com/DSC02149.JPG)
